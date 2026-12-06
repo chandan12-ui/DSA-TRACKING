@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/chandan12-ui/DSA-TRACKING/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0169-majority-element](https://github.com/chandan12-ui/DSA-TRACKING/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/chandan12-ui/DSA-TRACKING/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/chandan12-ui/DSA-TRACKING/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/chandan12-ui/DSA-TRACKING/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/chandan12-ui/DSA-TRACKING/tree/master/0349-intersection-of-two-arrays) |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/chandan12-ui/DSA-TRACKING/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0189-rotate-array](https://github.com/chandan12-ui/DSA-TRACKING/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/chandan12-ui/DSA-TRACKING/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/chandan12-ui/DSA-TRACKING/tree/master/0349-intersection-of-two-arrays) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/chandan12-ui/DSA-TRACKING/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -27,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/chandan12-ui/DSA-TRACKING/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/chandan12-ui/DSA-TRACKING/tree/master/0268-missing-number) |
 ## Binary Search
 |  |

@@ -1,33 +1,35 @@
 class Solution {
     public int[] rearrangeArray(int[] nums) {
 
-        ArrayList<Integer> nagative=new ArrayList<Integer>();
-        ArrayList<Integer> possitive=new ArrayList<Integer>();
-
-        int[] total=new int[nums.length];
+        ArrayList<Integer> possitive=new ArrayList<>();
+        ArrayList<Integer> negative=new ArrayList<>();
 
         for(int i=0;i<nums.length;i++){
-            if(nums[i]>0){
-                possitive.add(nums[i]);
-            }
-            else{
-                nagative.add(nums[i]);
-            }
+
+          if(nums[i]>0){
+            possitive.add(nums[i]);
+          }
+          else{
+            negative.add(nums[i]);
+          }
 
         }
-        int possitiveIndex=0;
-        int nagativeIndex=0;
-        for(int i=0;i<total.length;i++){
 
+        int posIndex=0;
+        int negIndex=0;
+
+        for(int i=0;i<nums.length;i++){
             if(i%2==0){
-                total[i]=possitive.get(possitiveIndex++);
+                nums[i]=possitive.get(posIndex++);
             }
             else{
-                total[i]=nagative.get(nagativeIndex++);
+                nums[i]=negative.get(negIndex++);
             }
-
         }
-        return total;
+        return nums;
+
+
+
         
     }
 }
